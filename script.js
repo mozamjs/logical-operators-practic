@@ -7,7 +7,7 @@
 
 
 // 9 > 8 && 3 + 7 === 11 || 4 !== '4' && 10 - 2 === 8 || 5 * 3 === 15
-// true && false || true && true || true
+// true && false ||true && true || true
 // false || true || true
 // true
 // console.log(  9 > 8 && 3 + 7 === 11 || 4 !== "4" && 10 - 2 === 8 || 5 * 3 === 15);
